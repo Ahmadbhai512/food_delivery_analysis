@@ -28,7 +28,7 @@ End-to-end analysis of 99,999 food delivery orders (Jan 2025 to Aug 2026) using 
 - Dates were converted to a standard format
 
 ## Dashboard Preview
-![Summary](Power%20BI/screenshots/summary.png)
+[Open the full dashboard (PDF)](Power%20BI/Dashboard.pdf)
 
 ## Project Structure
 - `Excel/` pivot tables
