@@ -1,0 +1,44 @@
+-- CREATE DATABASE food_delivery;
+-- USE food_delivery;
+
+-- CREATE TABLE orders (
+--   Order_ID VARCHAR(20),
+--   Order_Date VARCHAR(20),
+--   Order_Time VARCHAR(10),
+--   Customer_ID VARCHAR(20),
+--   Customer_Name VARCHAR(100),
+--   Customer_Age INT,
+--   City VARCHAR(50),
+--   Area VARCHAR(100),
+--   Restaurant VARCHAR(100),
+--   Cuisine VARCHAR(50),
+--   Item_Name VARCHAR(100),
+--   Quantity INT,
+--   Unit_Price_INR DECIMAL(12,2),
+--   Gross_Value_INR DECIMAL(12,2),
+--   Discount_INR DECIMAL(12,2),
+--   Packaging_Fee_INR DECIMAL(12,2),
+--   Delivery_Fee_INR DECIMAL(12,2),
+--   Tax_INR DECIMAL(12,2),
+--   Final_Order_Value_INR DECIMAL(12,2),
+--   Restaurant_Payout_INR DECIMAL(12,2),
+--   Platform_Revenue_INR DECIMAL(12,2),
+--   Estimated_Cost_INR DECIMAL(12,2),
+--   Estimated_Profit_INR DECIMAL(12,2),
+--   Payment_Method VARCHAR(50),
+--   Order_Status VARCHAR(30),
+--   Delivery_Time_Min INT,
+--   Distance_KM DECIMAL(6,2),
+--   Customer_Rating DECIMAL(3,1),
+--   Promo_Code VARCHAR(50),
+--   New_Customer VARCHAR(10),
+--   Device VARCHAR(30),
+--   Acquisition_Channel VARCHAR(50),
+--   Weather VARCHAR(30),
+--   Order_Hour INT,
+--   Meal_Period VARCHAR(30),
+--   Weekend VARCHAR(10)
+-- );
+
+-- SELECT COUNT(*) FROM orders;
+
